@@ -74,14 +74,8 @@
     }
 
     .container-prof{
-        flex-direction: row;
-        flex-wrap: wrap;
         justify-content: center;
-        align-items: flex-start;
-    }
-
-    .prof{
-        max-width: 500px;
+        width: 70%;
     }
 
     .grupo{

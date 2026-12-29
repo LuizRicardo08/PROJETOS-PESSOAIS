@@ -257,6 +257,7 @@ main > p{
     gap: 20px;
     padding-top: 20px;
     padding-bottom: 20px;
+    margin: auto;
 }
 
 .prof{
@@ -267,7 +268,7 @@ main > p{
     overflow: hidden;
     cursor: pointer;
     transition: all 0.3s;
-    max-width: 500px;
+    width: 100%;
 }
 
 .prof > h2{
@@ -294,6 +295,7 @@ main > p{
 .descricao{
     display: none;
     padding-top: 15px;
+    width: 100%;
 }
 
 .descricao > p{
